@@ -1,0 +1,35 @@
+
+site_name: Tiago Januario
+
+extra_css:
+  - css/gallery.css
+  - css/table.css
+
+nav:
+  - About: index.md
+  - Teaching: teaching.md
+  - Research: research.md
+  - Showcase: showcase.md
+  - Wishlist: https://www.amazon.com/hz/wishlist/ls/JF079Z5ZBY1O?ref_=wl_share
+  - CV: https://cs-people.bu.edu/januario/CV/cv.pdf
+
+markdown_extensions:
+  - md_in_html
+  - pymdownx.emoji
+  - admonition       # basic admonitions
+  - pymdownx.details # collapsible toggles
+  - attr_list
+  - toc:
+      toc_depth: 2
+  - pymdownx.arithmatex:
+      generic: true
+      
+extra_javascript:
+  - https://polyfill.io
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+theme:
+  name: mkdocs
+  user_color_mode_toggle: True
+  favicon: assets/favicon.ico
+  navigation_depth: 2
