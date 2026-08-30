@@ -4,6 +4,7 @@
 ## Boston University
 
 ### CS 111: Intro. to Computer Science I
+  - Fall 2026 (co-taught with [David Sullivan](https://cs-people.bu.edu/dgs/))
   - Fall 2025 (co-taught with [David Sullivan](https://cs-people.bu.edu/dgs/))
   - Spring 2025 (co-taught with [David Sullivan](https://cs-people.bu.edu/dgs/))
   - Fall 2024 (co-taught with [David Sullivan](https://cs-people.bu.edu/dgs/))
@@ -14,7 +15,7 @@
   - Spring 2024 (co-taught with [Christine Papadakis-Kanaris](https://www.bu.edu/cs/profiles/cpk/))
 
 ### CS 237: Probability in Computing
-   - [Summer 2026](teaching/cs237/su26.md)
+  - [Summer 2026](teaching/cs237/su26.md)
   - [Spring 2026](https://srtjanuario.github.io/2026.spring.cs237/) (co-taught with [Nathan Klein](https://nathan-klein.github.io/))
   - [Fall 2025](teaching/cs237/fa25.md) (co-taught with [Sofya Raskhodnikova](https://cs-people.bu.edu/sofya/))
   - [Summer 2025](teaching/cs237/su25/index.html)
@@ -37,6 +38,9 @@
 - [Summer 2025](teaching/cs312/su25/index.html)
 - [Spring 2025](teaching/cs312/sp25/index.html)
 - [Spring 2024](https://docs.google.com/document/d/1PEcWfnuBfJP--WAQpRBg6yziel5mQcyv8TMgZxjFiXs/edit?usp=drive_link)
+
+### CS630 - Graduate Algorithms
+- [Fall 2026](https://srtjanuario.github.io/2026.fall.cs630/)(co-taught with [Dora Erdös](https://cs-people.bu.edu/edori/))
 
 ---
 
