@@ -27,10 +27,6 @@
   - [Summer 2023](teaching/cs237/su23/index.html)
   - [Spring 2023](https://cs-people.bu.edu/sofya/cs237/) (co-taught with [Sofya Raskhodnikova](https://cs-people.bu.edu/sofya/))
 
-### CS 330: Intro. to Analysis of Algorithms 
-  - [Summer 2024](teaching/cs330/su24/index.html)
-  - [Summer 2023](teaching/cs330/su23/index.html)
-
 ### CS 312: Competitive Programming
 - [Fall 2026](teaching/cs312/fa26.md)
 - [Spring 2026](teaching/cs312/sp26.md)
@@ -39,8 +35,12 @@
 - [Spring 2025](teaching/cs312/sp25/index.html)
 - [Spring 2024](https://docs.google.com/document/d/1PEcWfnuBfJP--WAQpRBg6yziel5mQcyv8TMgZxjFiXs/edit?usp=drive_link)
 
+### CS 330: Intro. to Analysis of Algorithms 
+  - [Summer 2024](teaching/cs330/su24/index.html)
+  - [Summer 2023](teaching/cs330/su23/index.html)
+
 ### CS630 - Graduate Algorithms
-- [Fall 2026](https://srtjanuario.github.io/2026.fall.cs630/)(co-taught with [Dora Erdös](https://cs-people.bu.edu/edori/))
+- [Fall 2026](https://srtjanuario.github.io/2026.fall.cs630/) (co-taught with [Dora Erdös](https://cs-people.bu.edu/edori/))
 
 ---
 
